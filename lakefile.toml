@@ -1,0 +1,25 @@
+name = "feldman-hajek"
+defaultTargets = ["FeldmanHajek", "HilbertSchmidtOps", "Kakutani", "GaussianZeroOne", "CovarianceTraceClass", "CameronMartin"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.34.0-rc1"
+
+[[lean_lib]]
+name = "FeldmanHajek"
+
+[[lean_lib]]
+name = "HilbertSchmidtOps"
+
+[[lean_lib]]
+name = "Kakutani"
+
+[[lean_lib]]
+name = "GaussianZeroOne"
+
+[[lean_lib]]
+name = "CovarianceTraceClass"
+
+[[lean_lib]]
+name = "CameronMartin"

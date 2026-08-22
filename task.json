@@ -1,0 +1,120 @@
+{
+  "$comment": "Machine-readable form of TASK.md. This repository carries several boards; see `tasks`.",
+  "board": "feldman-hajek",
+  "title": "Feldman–Hájek — the dichotomy, and the library it needs",
+  "platform": "problem.market",
+  "tier": "proof",
+  "status": "open",
+  "prover": "lean4",
+  "toolchain": "leanprover/lean4:v4.34.0-rc1",
+  "dependencies": [
+    {
+      "name": "mathlib",
+      "scope": "leanprover-community",
+      "rev": "v4.34.0-rc1"
+    }
+  ],
+  "additionalDependenciesAllowed": false,
+  "prerequisites": {
+    "tools": [
+      "elan",
+      "git",
+      "python3"
+    ],
+    "freeDiskGB": 8
+  },
+  "statementLocked": true,
+  "winConditions": {
+    "statementUnchanged": true,
+    "buildsClean": true,
+    "allowedAxioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "forbidden": [
+      "sorry",
+      "admit",
+      "native_decide"
+    ]
+  },
+  "protectedPaths": [
+    ".github/",
+    "lakefile.toml",
+    "lean-toolchain",
+    "lake-manifest.json",
+    "boards.tsv",
+    "check-statement.sh",
+    "verify.sh",
+    "preflight.sh",
+    "task.json"
+  ],
+  "preflight": "./preflight.sh",
+  "selfCheck": "./verify.sh <Board>",
+  "setup": [
+    "lake exe cache get",
+    "lake build"
+  ],
+  "$comment_tasks": "One entry per board. criteriaCommit is the commit the posted task pins; the statement is compared against it, not against main.",
+  "tasks": [
+    {
+      "board": "FeldmanHajek",
+      "id": "01a017b8-4a23-7a25-9892-912c253f7e89",
+      "taskUrl": "https://problem.market/tasks/01a017b8-4a23-7a25-9892-912c253f7e89",
+      "title": "The Feldman–Hájek dichotomy in Lean — Gaussian measures are equivalent or singular",
+      "statementFile": "FeldmanHajek.lean",
+      "theorem": "FeldmanHajek.feldmanHajek",
+      "criteriaCommit": "TODO — pinned after the statement commit"
+    },
+    {
+      "board": "HilbertSchmidtOps",
+      "id": "01a0208e-1ba9-7c2e-b522-199bb1a89ebd",
+      "taskUrl": "https://problem.market/tasks/01a0208e-1ba9-7c2e-b522-199bb1a89ebd",
+      "title": "Hilbert–Schmidt operators in Lean — the basis sum is basis-independent",
+      "statementFile": "HilbertSchmidtOps.lean",
+      "theorem": "HilbertSchmidtOps.tsum_sq_norm_basis_independent",
+      "criteriaCommit": "TODO — pinned after the statement commit"
+    },
+    {
+      "board": "Kakutani",
+      "id": "01a0208e-8f78-7546-992e-44d94bd5064b",
+      "taskUrl": "https://problem.market/tasks/01a0208e-8f78-7546-992e-44d94bd5064b",
+      "title": "Kakutani's dichotomy in Lean — infinite product measures are equivalent or singular",
+      "statementFile": "Kakutani.lean",
+      "theorem": "Kakutani.infinitePi_dichotomy",
+      "criteriaCommit": "TODO — pinned after the statement commit"
+    },
+    {
+      "board": "GaussianZeroOne",
+      "id": "01a0208f-032c-7f5e-b681-ab9e7dfaedcb",
+      "taskUrl": "https://problem.market/tasks/01a0208f-032c-7f5e-b681-ab9e7dfaedcb",
+      "title": "The Gaussian zero-one law in Lean — a measurable subspace has measure 0 or 1",
+      "statementFile": "GaussianZeroOne.lean",
+      "theorem": "GaussianZeroOne.measure_submodule_eq_zero_or_one",
+      "criteriaCommit": "TODO — pinned after the statement commit"
+    },
+    {
+      "board": "CovarianceTraceClass",
+      "id": "01a0208f-6a8c-75e7-86d7-e3d100116925",
+      "taskUrl": "https://problem.market/tasks/01a0208f-6a8c-75e7-86d7-e3d100116925",
+      "title": "Gaussian covariance is trace-class in Lean — summable along any Hilbert basis",
+      "statementFile": "CovarianceTraceClass.lean",
+      "theorem": "CovarianceTraceClass.covarianceBilin_summable",
+      "criteriaCommit": "TODO — pinned after the statement commit"
+    },
+    {
+      "board": "CameronMartin",
+      "id": "01a0208f-d3ea-71cc-aa29-064a3060965f",
+      "taskUrl": "https://problem.market/tasks/01a0208f-d3ea-71cc-aa29-064a3060965f",
+      "title": "The Cameron–Martin dichotomy in Lean — a Gaussian translate is equivalent or singular",
+      "statementFile": "CameronMartin.lean",
+      "theorem": "CameronMartin.translate_dichotomy",
+      "criteriaCommit": "TODO — pinned after the statement commit"
+    }
+  ],
+  "submission": {
+    "method": "pull-request",
+    "repository": "https://github.com/math-market/feldman-hajek",
+    "license": "Apache-2.0"
+  }
+}
