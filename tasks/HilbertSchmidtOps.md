@@ -1,4 +1,4 @@
-<!-- problem.market task 01a0208e-1ba9-7c2e-b522-199bb1a89ebd · statement file HilbertSchmidtOps.lean · theorem HilbertSchmidtOps.tsum_sq_norm_basis_independent -->
+<!-- problem.market task 01a027a6-94a3-747e-9569-91c829270833 (supersedes 01a0208e-1ba9-7c2e-b522-199bb1a89ebd) · statement file HilbertSchmidtOps.lean · theorem HilbertSchmidtOps.tsum_sq_norm_basis_independent -->
 
 # Hilbert–Schmidt operators: basis independence
 

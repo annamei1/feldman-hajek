@@ -1,4 +1,4 @@
-<!-- problem.market task 01a0208f-032c-7f5e-b681-ab9e7dfaedcb · statement file GaussianZeroOne.lean · theorem GaussianZeroOne.measure_submodule_eq_zero_or_one -->
+<!-- problem.market task 01a027a6-f53a-72f6-9373-114a3f72d863 (supersedes 01a0208f-032c-7f5e-b681-ab9e7dfaedcb) · statement file GaussianZeroOne.lean · theorem GaussianZeroOne.measure_submodule_eq_zero_or_one -->
 
 # The Gaussian zero-one law
 

@@ -1,4 +1,4 @@
-<!-- problem.market task 01a0208e-8f78-7546-992e-44d94bd5064b · statement file Kakutani.lean · theorem Kakutani.infinitePi_dichotomy -->
+<!-- problem.market task 01a027a6-bff1-78f0-a1aa-526cf8f0be2e (supersedes 01a0208e-8f78-7546-992e-44d94bd5064b) · statement file Kakutani.lean · theorem Kakutani.infinitePi_dichotomy -->
 
 # Kakutani's dichotomy for infinite product measures
 

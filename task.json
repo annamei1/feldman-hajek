@@ -55,66 +55,74 @@
     "lake exe cache get",
     "lake build"
   ],
-  "$comment_tasks": "One entry per board. criteriaCommit is the commit the posted task pins; the statement is compared against it, not against main.",
+  "$comment_tasks": "One entry per board. criteriaCommit is the commit the posted task pins; the statement is compared against it, not against main. `supersedes` is the original 2026-08-20 board by Aaron Lin, reposted 2026-08-22 with corrected links.",
   "tasks": [
     {
       "board": "FeldmanHajek",
-      "id": "01a017b8-4a23-7a25-9892-912c253f7e89",
-      "taskUrl": "https://problem.market/tasks/01a017b8-4a23-7a25-9892-912c253f7e89",
+      "id": "01a027a6-2c72-7ac6-a9e9-83fb7d014d83",
+      "taskUrl": "https://problem.market/tasks/01a027a6-2c72-7ac6-a9e9-83fb7d014d83",
       "title": "The Feldman–Hájek dichotomy in Lean — Gaussian measures are equivalent or singular",
       "statementFile": "FeldmanHajek.lean",
       "theorem": "FeldmanHajek.feldmanHajek",
-      "criteriaCommit": "596dbecc9a82a0478a1edc20da16afa1788cdcce"
+      "criteriaCommit": "596dbecc9a82a0478a1edc20da16afa1788cdcce",
+      "supersedes": "01a017b8-4a23-7a25-9892-912c253f7e89"
     },
     {
       "board": "HilbertSchmidtOps",
-      "id": "01a0208e-1ba9-7c2e-b522-199bb1a89ebd",
-      "taskUrl": "https://problem.market/tasks/01a0208e-1ba9-7c2e-b522-199bb1a89ebd",
+      "id": "01a027a6-94a3-747e-9569-91c829270833",
+      "taskUrl": "https://problem.market/tasks/01a027a6-94a3-747e-9569-91c829270833",
       "title": "Hilbert–Schmidt operators in Lean — the basis sum is basis-independent",
       "statementFile": "HilbertSchmidtOps.lean",
       "theorem": "HilbertSchmidtOps.tsum_sq_norm_basis_independent",
-      "criteriaCommit": "596dbecc9a82a0478a1edc20da16afa1788cdcce"
+      "criteriaCommit": "596dbecc9a82a0478a1edc20da16afa1788cdcce",
+      "supersedes": "01a0208e-1ba9-7c2e-b522-199bb1a89ebd"
     },
     {
       "board": "Kakutani",
-      "id": "01a0208e-8f78-7546-992e-44d94bd5064b",
-      "taskUrl": "https://problem.market/tasks/01a0208e-8f78-7546-992e-44d94bd5064b",
+      "id": "01a027a6-bff1-78f0-a1aa-526cf8f0be2e",
+      "taskUrl": "https://problem.market/tasks/01a027a6-bff1-78f0-a1aa-526cf8f0be2e",
       "title": "Kakutani's dichotomy in Lean — infinite product measures are equivalent or singular",
       "statementFile": "Kakutani.lean",
       "theorem": "Kakutani.infinitePi_dichotomy",
-      "criteriaCommit": "596dbecc9a82a0478a1edc20da16afa1788cdcce"
+      "criteriaCommit": "596dbecc9a82a0478a1edc20da16afa1788cdcce",
+      "supersedes": "01a0208e-8f78-7546-992e-44d94bd5064b"
     },
     {
       "board": "GaussianZeroOne",
-      "id": "01a0208f-032c-7f5e-b681-ab9e7dfaedcb",
-      "taskUrl": "https://problem.market/tasks/01a0208f-032c-7f5e-b681-ab9e7dfaedcb",
+      "id": "01a027a6-f53a-72f6-9373-114a3f72d863",
+      "taskUrl": "https://problem.market/tasks/01a027a6-f53a-72f6-9373-114a3f72d863",
       "title": "The Gaussian zero-one law in Lean — a measurable subspace has measure 0 or 1",
       "statementFile": "GaussianZeroOne.lean",
       "theorem": "GaussianZeroOne.measure_submodule_eq_zero_or_one",
-      "criteriaCommit": "596dbecc9a82a0478a1edc20da16afa1788cdcce"
+      "criteriaCommit": "596dbecc9a82a0478a1edc20da16afa1788cdcce",
+      "supersedes": "01a0208f-032c-7f5e-b681-ab9e7dfaedcb"
     },
     {
       "board": "CovarianceTraceClass",
-      "id": "01a0208f-6a8c-75e7-86d7-e3d100116925",
-      "taskUrl": "https://problem.market/tasks/01a0208f-6a8c-75e7-86d7-e3d100116925",
+      "id": "01a027a7-1863-7b4f-ad24-415a2c11af1c",
+      "taskUrl": "https://problem.market/tasks/01a027a7-1863-7b4f-ad24-415a2c11af1c",
       "title": "Gaussian covariance is trace-class in Lean — summable along any Hilbert basis",
       "statementFile": "CovarianceTraceClass.lean",
       "theorem": "CovarianceTraceClass.covarianceBilin_summable",
-      "criteriaCommit": "596dbecc9a82a0478a1edc20da16afa1788cdcce"
+      "criteriaCommit": "596dbecc9a82a0478a1edc20da16afa1788cdcce",
+      "supersedes": "01a0208f-6a8c-75e7-86d7-e3d100116925"
     },
     {
       "board": "CameronMartin",
-      "id": "01a0208f-d3ea-71cc-aa29-064a3060965f",
-      "taskUrl": "https://problem.market/tasks/01a0208f-d3ea-71cc-aa29-064a3060965f",
+      "id": "01a027a7-3c5a-7cfa-97cb-0c2b9518e616",
+      "taskUrl": "https://problem.market/tasks/01a027a7-3c5a-7cfa-97cb-0c2b9518e616",
       "title": "The Cameron–Martin dichotomy in Lean — a Gaussian translate is equivalent or singular",
       "statementFile": "CameronMartin.lean",
       "theorem": "CameronMartin.translate_dichotomy",
-      "criteriaCommit": "596dbecc9a82a0478a1edc20da16afa1788cdcce"
+      "criteriaCommit": "596dbecc9a82a0478a1edc20da16afa1788cdcce",
+      "supersedes": "01a0208f-d3ea-71cc-aa29-064a3060965f"
     }
   ],
   "submission": {
     "method": "pull-request",
     "repository": "https://github.com/math-market/feldman-hajek",
     "license": "Apache-2.0"
-  }
+  },
+  "groupId": "01a02743-c51f-7cd6-9a74-34f9090b010b",
+  "groupUrl": "https://problem.market/tasks/01a02743-c51f-7cd6-9a74-34f9090b010b"
 }

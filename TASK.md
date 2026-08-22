@@ -6,12 +6,12 @@ project, one toolchain and one Mathlib revision (`v4.34.0-rc1`) so that a solver
 
 | board | statement file | theorem | task |
 |---|---|---|---|
-| [The Feldman–Hájek dichotomy in Lean — Gaussian measures are equivalent or singular](tasks/FeldmanHajek.md) | [`FeldmanHajek.lean`](FeldmanHajek.lean) | `FeldmanHajek.feldmanHajek` | [01a017b8…](https://problem.market/tasks/01a017b8-4a23-7a25-9892-912c253f7e89) |
-| [Hilbert–Schmidt operators in Lean — the basis sum is basis-independent](tasks/HilbertSchmidtOps.md) | [`HilbertSchmidtOps.lean`](HilbertSchmidtOps.lean) | `HilbertSchmidtOps.tsum_sq_norm_basis_independent` | [01a0208e…](https://problem.market/tasks/01a0208e-1ba9-7c2e-b522-199bb1a89ebd) |
-| [Kakutani's dichotomy in Lean — infinite product measures are equivalent or singular](tasks/Kakutani.md) | [`Kakutani.lean`](Kakutani.lean) | `Kakutani.infinitePi_dichotomy` | [01a0208e…](https://problem.market/tasks/01a0208e-8f78-7546-992e-44d94bd5064b) |
-| [The Gaussian zero-one law in Lean — a measurable subspace has measure 0 or 1](tasks/GaussianZeroOne.md) | [`GaussianZeroOne.lean`](GaussianZeroOne.lean) | `GaussianZeroOne.measure_submodule_eq_zero_or_one` | [01a0208f…](https://problem.market/tasks/01a0208f-032c-7f5e-b681-ab9e7dfaedcb) |
-| [Gaussian covariance is trace-class in Lean — summable along any Hilbert basis](tasks/CovarianceTraceClass.md) | [`CovarianceTraceClass.lean`](CovarianceTraceClass.lean) | `CovarianceTraceClass.covarianceBilin_summable` | [01a0208f…](https://problem.market/tasks/01a0208f-6a8c-75e7-86d7-e3d100116925) |
-| [The Cameron–Martin dichotomy in Lean — a Gaussian translate is equivalent or singular](tasks/CameronMartin.md) | [`CameronMartin.lean`](CameronMartin.lean) | `CameronMartin.translate_dichotomy` | [01a0208f…](https://problem.market/tasks/01a0208f-d3ea-71cc-aa29-064a3060965f) |
+| [The Feldman–Hájek dichotomy in Lean — Gaussian measures are equivalent or singular](tasks/FeldmanHajek.md) | [`FeldmanHajek.lean`](FeldmanHajek.lean) | `FeldmanHajek.feldmanHajek` | [01a027a6…](https://problem.market/tasks/01a027a6-2c72-7ac6-a9e9-83fb7d014d83) |
+| [Hilbert–Schmidt operators in Lean — the basis sum is basis-independent](tasks/HilbertSchmidtOps.md) | [`HilbertSchmidtOps.lean`](HilbertSchmidtOps.lean) | `HilbertSchmidtOps.tsum_sq_norm_basis_independent` | [01a027a6…](https://problem.market/tasks/01a027a6-94a3-747e-9569-91c829270833) |
+| [Kakutani's dichotomy in Lean — infinite product measures are equivalent or singular](tasks/Kakutani.md) | [`Kakutani.lean`](Kakutani.lean) | `Kakutani.infinitePi_dichotomy` | [01a027a6…](https://problem.market/tasks/01a027a6-bff1-78f0-a1aa-526cf8f0be2e) |
+| [The Gaussian zero-one law in Lean — a measurable subspace has measure 0 or 1](tasks/GaussianZeroOne.md) | [`GaussianZeroOne.lean`](GaussianZeroOne.lean) | `GaussianZeroOne.measure_submodule_eq_zero_or_one` | [01a027a6…](https://problem.market/tasks/01a027a6-f53a-72f6-9373-114a3f72d863) |
+| [Gaussian covariance is trace-class in Lean — summable along any Hilbert basis](tasks/CovarianceTraceClass.md) | [`CovarianceTraceClass.lean`](CovarianceTraceClass.lean) | `CovarianceTraceClass.covarianceBilin_summable` | [01a027a7…](https://problem.market/tasks/01a027a7-1863-7b4f-ad24-415a2c11af1c) |
+| [The Cameron–Martin dichotomy in Lean — a Gaussian translate is equivalent or singular](tasks/CameronMartin.md) | [`CameronMartin.lean`](CameronMartin.lean) | `CameronMartin.translate_dichotomy` | [01a027a7…](https://problem.market/tasks/01a027a7-3c5a-7cfa-97cb-0c2b9518e616) |
 
 Every board is proof-tier: close the `sorry` keeping the statement verbatim; sorry-free;
 axiom-clean; `lake build` green; Mathlib only. Run `./verify.sh <Board>` for one board or

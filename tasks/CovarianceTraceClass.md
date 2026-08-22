@@ -1,4 +1,4 @@
-<!-- problem.market task 01a0208f-6a8c-75e7-86d7-e3d100116925 · statement file CovarianceTraceClass.lean · theorem CovarianceTraceClass.covarianceBilin_summable -->
+<!-- problem.market task 01a027a7-1863-7b4f-ad24-415a2c11af1c (supersedes 01a0208f-6a8c-75e7-86d7-e3d100116925) · statement file CovarianceTraceClass.lean · theorem CovarianceTraceClass.covarianceBilin_summable -->
 
 # The covariance of a Gaussian measure is trace-class
 

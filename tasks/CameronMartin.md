@@ -1,4 +1,4 @@
-<!-- problem.market task 01a0208f-d3ea-71cc-aa29-064a3060965f · statement file CameronMartin.lean · theorem CameronMartin.translate_dichotomy -->
+<!-- problem.market task 01a027a7-3c5a-7cfa-97cb-0c2b9518e616 (supersedes 01a0208f-d3ea-71cc-aa29-064a3060965f) · statement file CameronMartin.lean · theorem CameronMartin.translate_dichotomy -->
 
 # The Cameron–Martin dichotomy for translates
 

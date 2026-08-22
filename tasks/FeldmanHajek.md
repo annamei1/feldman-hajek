@@ -1,4 +1,4 @@
-<!-- problem.market task 01a017b8-4a23-7a25-9892-912c253f7e89 · statement file FeldmanHajek.lean · theorem FeldmanHajek.feldmanHajek -->
+<!-- problem.market task 01a027a6-2c72-7ac6-a9e9-83fb7d014d83 (supersedes 01a017b8-4a23-7a25-9892-912c253f7e89) · statement file FeldmanHajek.lean · theorem FeldmanHajek.feldmanHajek -->
 
 # The Feldman–Hájek dichotomy, in Lean
 
