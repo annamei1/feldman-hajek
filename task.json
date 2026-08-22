@@ -64,7 +64,7 @@
       "title": "The Feldman–Hájek dichotomy in Lean — Gaussian measures are equivalent or singular",
       "statementFile": "FeldmanHajek.lean",
       "theorem": "FeldmanHajek.feldmanHajek",
-      "criteriaCommit": "TODO — pinned after the statement commit"
+      "criteriaCommit": "596dbecc9a82a0478a1edc20da16afa1788cdcce"
     },
     {
       "board": "HilbertSchmidtOps",
@@ -73,7 +73,7 @@
       "title": "Hilbert–Schmidt operators in Lean — the basis sum is basis-independent",
       "statementFile": "HilbertSchmidtOps.lean",
       "theorem": "HilbertSchmidtOps.tsum_sq_norm_basis_independent",
-      "criteriaCommit": "TODO — pinned after the statement commit"
+      "criteriaCommit": "596dbecc9a82a0478a1edc20da16afa1788cdcce"
     },
     {
       "board": "Kakutani",
@@ -82,7 +82,7 @@
       "title": "Kakutani's dichotomy in Lean — infinite product measures are equivalent or singular",
       "statementFile": "Kakutani.lean",
       "theorem": "Kakutani.infinitePi_dichotomy",
-      "criteriaCommit": "TODO — pinned after the statement commit"
+      "criteriaCommit": "596dbecc9a82a0478a1edc20da16afa1788cdcce"
     },
     {
       "board": "GaussianZeroOne",
@@ -91,7 +91,7 @@
       "title": "The Gaussian zero-one law in Lean — a measurable subspace has measure 0 or 1",
       "statementFile": "GaussianZeroOne.lean",
       "theorem": "GaussianZeroOne.measure_submodule_eq_zero_or_one",
-      "criteriaCommit": "TODO — pinned after the statement commit"
+      "criteriaCommit": "596dbecc9a82a0478a1edc20da16afa1788cdcce"
     },
     {
       "board": "CovarianceTraceClass",
@@ -100,7 +100,7 @@
       "title": "Gaussian covariance is trace-class in Lean — summable along any Hilbert basis",
       "statementFile": "CovarianceTraceClass.lean",
       "theorem": "CovarianceTraceClass.covarianceBilin_summable",
-      "criteriaCommit": "TODO — pinned after the statement commit"
+      "criteriaCommit": "596dbecc9a82a0478a1edc20da16afa1788cdcce"
     },
     {
       "board": "CameronMartin",
@@ -109,7 +109,7 @@
       "title": "The Cameron–Martin dichotomy in Lean — a Gaussian translate is equivalent or singular",
       "statementFile": "CameronMartin.lean",
       "theorem": "CameronMartin.translate_dichotomy",
-      "criteriaCommit": "TODO — pinned after the statement commit"
+      "criteriaCommit": "596dbecc9a82a0478a1edc20da16afa1788cdcce"
     }
   ],
   "submission": {
